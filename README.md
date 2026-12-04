@@ -4,7 +4,8 @@ A small Chrome extension that saves a PNG of the current tab, either as it is sh
 
 - **Capture visible area** saves what is on screen at the window's current size.
 - **Presets** (iPhone 17 Pro, Full HD, MacBook Full Screen) capture at that size straight away.
-- **Custom** captures at any width × height, at 1×, 2× or 3× pixel density, with optional mobile layout rules.
+- **Custom** captures at any width × height, at 1×, 2× or 3× pixel density.
+- **Mobile** makes the capture look like a phone: the page's mobile viewport settings apply, the browser reports itself as iPhone Safari, and touch input is emulated (so `hover: none` and `pointer: coarse` match). The tab is reloaded before the capture, and again afterwards to restore the desktop version, so unsaved input on the page is lost.
 
 Set sizes are rendered through Chrome's debugger API (the same mechanism as DevTools' device mode), so they can be larger than your screen. Chrome shows a "started debugging this browser" bar for a moment during those captures.
 
