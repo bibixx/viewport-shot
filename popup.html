@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <span class="title">Screenshot</span>
+    <kbd id="shortcut" hidden></kbd>
+  </header>
+
+  <button class="btn primary" id="current">Capture visible area</button>
+
+  <div class="label">Presets</div>
+  <div class="list" id="presets"></div>
+
+  <div class="label">Custom</div>
+  <form id="sized">
+    <div class="dims">
+      <label class="field"><span>W</span><input type="number" id="width" min="1" max="10000" required></label>
+      <span class="times">×</span>
+      <label class="field"><span>H</span><input type="number" id="height" min="1" max="10000" required></label>
+    </div>
+    <div class="options">
+      <div class="segmented" role="radiogroup" aria-label="Pixel density">
+        <label><input type="radio" name="scale" value="1"><span>1×</span></label>
+        <label><input type="radio" name="scale" value="2"><span>2×</span></label>
+        <label><input type="radio" name="scale" value="3"><span>3×</span></label>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="mobile">
+        <span class="track"></span>
+        Mobile
+      </label>
+    </div>
+    <button class="btn outline" type="submit">Capture custom size</button>
+  </form>
+
+  <script src="popup.js"></script>
+</body>
+</html>
